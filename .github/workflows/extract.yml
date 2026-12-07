@@ -1,11 +1,6 @@
 name: extract patches
 
 on:
-  push:
-    branches:
-      - 'main'
-  repository_dispatch:
-    types: [ build ]
   workflow_dispatch:
 
 jobs:
